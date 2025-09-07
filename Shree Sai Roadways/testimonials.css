@@ -1,0 +1,76 @@
+/* Navigation Bar */
+nav {
+  background: #021f3c; /* Blue background */
+  padding: 15px;
+  text-align: right;
+}
+
+nav a {
+  color: white;        /* White text */
+  margin: 0 20px;      /* Space between links */
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: rgb(255, 0, 0);       /* Hover color */
+  text-decoration: underline;
+}
+
+
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #f5f5f5, #eaf7ff);
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Testimonials Section */
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Testimonial Cards */
+.testimonial {
+  background: #f9f9f9;
+  border-left: 5px solid #007BFF;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.testimonial:hover {
+  background: #dceeff;
+  transform: scale(1.03);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Testimonial Text */
+.testimonial p {
+  font-size: 16px;
+  margin: 0 0 10px;
+  color: #444;
+}
+
+.testimonial span {
+  display: block;
+  font-style: italic;
+  color: #555;
+  text-align: right;
+}
